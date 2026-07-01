@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Portfolio</h2>
+        <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Men haqimda</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Salom, Men <span>Farangiz</span></h1>
+        <p>Web Developer | Frontend Dasturchi</p>
+        <a href="#contact" class="btn">Bog'lanish</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>Men haqimda</h2>
+    <p>
+        Men HTML va CSS yordamida zamonaviy, responsiv va chiroyli
+        web-saytlar yaratishga qiziqaman.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Ko'nikmalar</h2>
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Responsive Design</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Loyihalar</h2>
+
+    <div class="project">
+        <h3>Portfolio Sayti</h3>
+        <p>HTML va CSS yordamida yaratilgan shaxsiy portfolio.</p>
+    </div>
+
+    <div class="project">
+        <h3>Landing Page</h3>
+        <p>Biznes uchun zamonaviy landing page.</p>
+    </div>
+
+    <div class="project">
+        <h3>Texnikum Web Sayti</h3>
+        <p>Ta'lim muassasasi uchun responsiv sayt.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Aloqa</h2>
+    <p>Email: farangiz@example.com</p>
+    <p>Telefon: +998 90 123 45 67</p>
+</section>
+
+<footer>
+    <p>© 2026 Farangiz | Barcha huquqlar himoyalangan.</p>
+</footer>
+
+</body>
+</html>
